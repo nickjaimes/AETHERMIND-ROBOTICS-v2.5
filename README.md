@@ -888,3 +888,11 @@ The most current version is available through the AETHERMIND customer portal.
 
 © 2025 AETHERMIND Robotics, Inc. All rights reserved.
 AETHERMIND® is a registered trademark of AETHERMIND Robotics, Inc.
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. INTRODUCTION ON  AETHERMIND TOBOTIC v2.5`
+2. `2. DEEP DIVE`
+3. `3. TECHNICAL IMPLEMENTATION`
